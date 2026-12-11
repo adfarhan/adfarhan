@@ -15,7 +15,7 @@
 
 &nbsp;
 
-### whoami
+### Me??
 
 <p>
 I'm Ade Farhan — a web developer focused on building practical applications with Laravel, PHP, and JavaScript. I enjoy turning real-world problems (school systems, healthcare records, lending platforms) into working software, and I'm currently expanding into new frameworks and tools.
