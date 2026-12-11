@@ -56,35 +56,6 @@ I'm Ade Farhan — a web developer focused on building practical applications wi
 
 &nbsp;
 
-### selected work
-
-<table align="center" width="100%">
-<tr>
-<td width="50%" valign="top">
-<b>Web_Medika_Care</b><br>
-<sub>Healthcare service management system — Laravel.</sub>
-</td>
-<td width="50%" valign="top">
-<b>Web_SiPinjam</b><br>
-<sub>Lending and borrowing records system — Laravel.</sub>
-</td>
-</tr>
-<tr><td colspan="2">&nbsp;</td></tr>
-<tr>
-<td width="50%" valign="top">
-<b>Web_PPS_SMKN1Kawali</b><br>
-<sub>School information site — JavaScript.</sub>
-</td>
-<td width="50%" valign="top">
-<b>Web_Cv_AdeFarhanG</b><br>
-<sub>Interactive curriculum vitae — HTML.</sub>
-</td>
-</tr>
-</table>
-
-&nbsp;
-
----
 
 &nbsp;
 
