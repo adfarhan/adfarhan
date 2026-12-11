@@ -24,7 +24,7 @@ I'm Ade Farhan — a web developer focused on building practical applications wi
 &nbsp;
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,python,java,mysql,git,vscode&theme=dark" alt="tech stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,tailwind,react,python,java,mysql,git,vscode&theme=dark" alt="tech stack" />
 </div>
 
 <p align="center"><sub>core · <code>Laravel</code> · <code>PHP</code> · <code>JavaScript</code> &nbsp;—&nbsp; tools · <code>MySQL</code> · <code>Git</code> · <code>VS Code</code></sub></p>
